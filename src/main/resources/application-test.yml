@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/starterpro_test
+    username: starterpro_test
+    password: starterpro_test
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+  flyway:
+    enabled: true
+
+jwt:
+  secret: test-secret-key-for-testing-only-must-be-at-least-256-bits-long-abcdef1234567890
+  access-token-expiration-ms: 900000
+  refresh-token-expiration-ms: 604800000
+
+logging:
+  level:
+    com.starterpro: DEBUG
