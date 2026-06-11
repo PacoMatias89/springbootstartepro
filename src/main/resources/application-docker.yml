@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:db}:${DB_PORT:5432}/${DB_NAME:starterpro}
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.starterpro: INFO

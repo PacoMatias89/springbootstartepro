@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    show-sql: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/starterpro
+
+logging:
+  level:
+    com.starterpro: DEBUG
+    org.springframework.security: DEBUG
